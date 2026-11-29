@@ -17,11 +17,11 @@
                 "id": 11125589,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T18:23:48Z",
-                "open_issues": 3673,
+                "last_commit": "2026-11-28T06:04:50Z",
+                "open_issues": 3675,
                 "owner": "keycloak",
                 "repo": "keycloak",
-                "stars": 38094,
+                "stars": 38110,
                 "topics": [
                   "keycloak",
                   "oidc",
@@ -233,7 +233,7 @@
                 "open_issues": 9,
                 "owner": "TNG",
                 "repo": "keycloak-mock",
-                "stars": 133,
+                "stars": 132,
                 "topics": [
                   "keycloak",
                   "mock",
@@ -493,7 +493,7 @@
                 "open_issues": 56,
                 "owner": "netzbegruenung",
                 "repo": "keycloak-mfa-plugins",
-                "stars": 305,
+                "stars": 306,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:06:05.850Z"
@@ -631,7 +631,7 @@
                 "id": 117218755,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:36:18Z",
+                "last_commit": "2026-11-28T14:31:33Z",
                 "open_issues": 3,
                 "owner": "leroyguillaume",
                 "repo": "keycloak-bcrypt",
@@ -1793,7 +1793,7 @@
                 "id": 18187508,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T08:35:15Z",
+                "last_commit": "2026-11-28T08:46:14Z",
                 "open_issues": 0,
                 "owner": "OpenIDC",
                 "repo": "mod_auth_openidc",
@@ -2808,7 +2808,7 @@
                 "id": 1131222929,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-24T20:00:58Z",
+                "last_commit": "2026-11-28T21:18:40Z",
                 "open_issues": 15,
                 "owner": "Hostzero-GmbH",
                 "repo": "keycloak-operator",
@@ -3188,11 +3188,11 @@
                 "id": 11125589,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T18:23:48Z",
-                "open_issues": 3673,
+                "last_commit": "2026-11-28T06:04:50Z",
+                "open_issues": 3675,
                 "owner": "keycloak",
                 "repo": "keycloak",
-                "stars": 38094,
+                "stars": 38110,
                 "topics": [
                   "keycloak",
                   "oidc",
@@ -3217,7 +3217,7 @@
                 "open_issues": 65,
                 "owner": "keycloak",
                 "repo": "keycloak-quickstarts",
-                "stars": 2369,
+                "stars": 2370,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:06:05.850Z"
@@ -3288,7 +3288,7 @@
                 "id": 69779247,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:58:37Z",
+                "last_commit": "2026-11-28T20:34:13Z",
                 "open_issues": 58,
                 "owner": "CodeverDotDev",
                 "repo": "codever",
@@ -4055,7 +4055,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:53:25.159Z",
+    "last_updated": "2026-11-29T03:01:25.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for learning about http://www.keycloak.org",
